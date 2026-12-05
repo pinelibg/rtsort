@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.8](https://github.com/pinelibg/rtsort/compare/v0.6.7...v0.6.8) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([#132](https://github.com/pinelibg/rtsort/issues/132)) ([484b4da](https://github.com/pinelibg/rtsort/commit/484b4dac4949c783ae76ac244bb6127f5202d207))
+
 ## [0.6.7](https://github.com/pinelibg/rtsort/compare/v0.6.6...v0.6.7) (2026-11-23)
 
 
