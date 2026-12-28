@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.6.9](https://github.com/pinelibg/rtsort/compare/v0.6.8...v0.6.9) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([#137](https://github.com/pinelibg/rtsort/issues/137)) ([018a204](https://github.com/pinelibg/rtsort/commit/018a2043dd7f18179581979022bea93e9b2d6704))
+* **deps:** lock file maintenance ([#139](https://github.com/pinelibg/rtsort/issues/139)) ([2363835](https://github.com/pinelibg/rtsort/commit/236383575aa15c0f90567a9669cae5aac8a5b3d6))
+* **deps:** lock file maintenance ([#142](https://github.com/pinelibg/rtsort/issues/142)) ([3339dc3](https://github.com/pinelibg/rtsort/commit/3339dc3bfbe61f12ec9ecf04c7c1f4a5b6ee1746))
+
 ## [0.6.8](https://github.com/pinelibg/rtsort/compare/v0.6.7...v0.6.8) (2026-12-07)
 
 
